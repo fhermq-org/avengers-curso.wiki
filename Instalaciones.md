@@ -1,4 +1,4 @@
-### Passos de Instalacion
+### Pasos de Instalacion
 
 1. Clone
 2. Install Dependences
