@@ -2,6 +2,6 @@
 
 Hola mundo desde wiki
 
-[Instalaciones](https://docs.github.com/es/issues/tracking-your-work-with-issues/about-issues)
+[Instalaciones](https://github.com/fhermq/avengers-curso/wiki/Instalaciones)
 
 
